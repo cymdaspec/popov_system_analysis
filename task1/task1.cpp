@@ -7,7 +7,7 @@
 
 using namespace std;
 
-vector<vector<vector<bool>>> main1(const string s, const string e)
+vector<vector<vector<bool>>> main(const string s, const string e)
 {
     string line;
     stringstream stream(s);
@@ -62,7 +62,7 @@ vector<vector<vector<bool>>> main1(const string s, const string e)
         r1[u][v] = true;
     }
 
-    //R3 потомки
+    //R3 ГЇГ®ГІГ®Г¬ГЄГЁ
     vector<vector<bool>> r3;
     r3.resize(n);
     for (int i = 0; i < n; i++) {
@@ -97,7 +97,7 @@ vector<vector<vector<bool>>> main1(const string s, const string e)
     }
 
 
-    //R4 предки
+    //R4 ГЇГ°ГҐГ¤ГЄГЁ
     vector<vector<bool>> r4;
     r4.resize(n);
     for (int i = 0; i < n; i++) {
@@ -122,7 +122,7 @@ vector<vector<vector<bool>>> main1(const string s, const string e)
         }
     }
 
-    //R2 обратные
+    //R2 Г®ГЎГ°Г ГІГ­Г»ГҐ
     vector<vector<bool>> r2;
     r2.resize(n);
     for (int i = 0; i < n; i++) {
@@ -135,7 +135,7 @@ vector<vector<vector<bool>>> main1(const string s, const string e)
         r2[v][u] = true;
     }
 
-    //R5 сами на себя
+    //R5 Г±Г Г¬ГЁ Г­Г  Г±ГҐГЎГї
     vector<vector<bool>> r5;
     r5.resize(n);
     for (int i = 0; i < n; i++) {
@@ -153,12 +153,12 @@ vector<vector<vector<bool>>> main1(const string s, const string e)
     return result;
 }
 
-int main() {
+int main_demo() {
 
     string str = "1,2\n1,3\n3,4\n3,5\n5,6\n6,7";
     string root = "4";
 
-    vector<vector<vector<bool>>> mats = main1(str, root);
+    vector<vector<vector<bool>>> mats = main(str, root);
 
     for (int k = 0; k < mats.size(); k++) {
         cout << "Matrix " << k + 1 << ":\n";
